@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <style>
+        body {
+            font-family: Poppins, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .result-box {
+            width: 450px;
+            padding: 35px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: white;
+            text-align: center;
+            box-shadow: 0 0 25px rgba(0,0,0,0.5);
+        }
+
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .message {
+            margin-top: 15px;
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        .back-btn {
+            margin-top: 25px;
+            padding: 12px 20px;
+            background: #00ADB5;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .back-btn:hover {
+            background: #02cfd2;
+        }
+    </style>
+</head>
+<body>
+    <div class="result-box">
+
+        <!-- Use default values in case variables are missing -->
+        <div class="title" style="color: {{ color | default('#ffffff') }};">
+            {{ title | default('Result') }}
+        </div>
+
+        <div class="message">
+            {{ message | default('No message available') }}
+        </div>
+
+        <br>
+
+        <form action="/">
+            <button class="back-btn">← Try Again</button>
+        </form>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,13 @@
+study_hours,attendance,assignments,midterm,final_grade
+3,75,80,60,Pass
+5,90,85,72,Pass
+1,40,50,30,Fail
+2,60,70,45,Pass
+4,80,85,55,Pass
+1,35,40,25,Fail
+3,88,90,65,Pass
+2,45,60,35,Fail
+6,95,92,78,Pass
+1,25,30,20,Fail
+4,70,80,50,Pass
+5,85,88,70,Pass
