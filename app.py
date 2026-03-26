@@ -33,4 +33,4 @@ def predict():
     return render_template("result.html", title=title, message=message, color=color)
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run()
